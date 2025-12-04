@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat'bruti - Le Chatbot Complètement à Côté</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💀 Chat'bruti 💀</h1>
+            <p>Le chatbot complètement à côté de la plaque</p>
+        </div>
+
+        <div class="character-info">
+            <div class="character-avatar">🤡</div>
+            <div class="character-details">
+                <h3 id="charName">Bruti le Philosophe</h3>
+                <p id="charStatus">En mode "j'ai pas compris mais je réponds quand même"</p>
+            </div>
+        </div>
+
+        <div class="chat-container" id="chatContainer">
+            <div class="message system">
+                <div class="message-bubble">
+                    Bienvenue chez Chat'bruti ! Pose une question sérieuse et je t'en donnerai une réponse... créative ! 🎭
+                </div>
+            </div>
+        </div>
+
+        <div class="input-section">
+            <div style="width: 100%;">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="userInput" 
+                        placeholder="Pose une question (qui sera complètement déformée)..."
+                        autocomplete="off"
+                    >
+                    <button class="btn" onclick="sendMessage()">Envoyer</button>
+                    <button class="btn btn-secondary" onclick="toggleCharacter()" title="Changer de personnalité">🎭</button>
+                </div>
+                <div class="suggestions" id="suggestions"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="ui.js"></script>
+    <script src="chat.js"></script>
+</body>
+</html>
+
+
+
